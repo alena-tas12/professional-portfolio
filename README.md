@@ -1,16 +1,25 @@
-# React + Vite
+# Engineering Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A React + Vite portfolio presenting systems engineering case studies, technical domains, and selected academic/experimental projects.
 
-Currently, two official plugins are available:
+## Local development
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Install dependencies: `npm ci`
+- Start development server: `npm run dev`
+- Production build: `npm run build`
+- Preview build: `npm run preview`
 
-## React Compiler
+## Content and configuration
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Project/profile data is maintained in `src/data.js`. Before public deployment, verify all project descriptions, implementation statuses, education details, contact channels, and evidence claims. Do not publish placeholder contact information or claim a downloadable resume unless a real file is linked.
 
-## Expanding the Oxlint configuration
+## Current portfolio corrections
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- Project Genesis links to the actual `Project-Genesis` repository.
+- NetSage links to the actual `NetAI-Sage` repository.
+- Placeholder email and generic LinkedIn links have been removed from the data record.
+- The nonfunctional resume-download anchor now links to the GitHub repository profile.
+
+## Deployment
+
+This is a static frontend. Build with Vite and deploy the generated `dist/` directory to a compatible static host. Review the hosting configuration in `wrangler.jsonc` before publishing.
