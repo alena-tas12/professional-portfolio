@@ -4,9 +4,9 @@ export const masterRecord = {
     title: 'Computational Systems Builder',
     taglines: ['Architecture', 'AI Systems', 'Computational Modelling', 'Infrastructure'],
     description: 'I design and build computational systems that model, observe, reason about, and interact with complex environments. My work spans AI systems, computational simulation, human-system interaction, networking, cloud infrastructure, and embedded systems.',
-    email: 'alena@example.local',
+    email: '',
     github: 'https://github.com/alena-tas12',
-    linkedin: 'https://linkedin.com'
+    linkedin: ''
   },
   intellectualIdentity: {
     title: "How I Think",
@@ -60,7 +60,7 @@ export const masterRecord = {
       architecture: 'Simulation Engine -> State Tracking -> Comparative Metrics -> 3D WebGL Visualization Engine.',
       implementation: 'TypeScript, React, WebGL, Node.js backend for simulation state.',
       status: 'Implemented & Research',
-      repository: 'https://github.com/alena-tas12/educational-system-simulations',
+      repository: 'https://github.com/alena-tas12/Project-Genesis',
       evidence: ['Simulation Engine', 'Taxonomy Research', 'SIH/MoSPI Extension Application']
     },
     {
@@ -72,8 +72,8 @@ export const masterRecord = {
       architecture: 'Integrates simulated VLANs, DHCP, NAT, and firewalls with LLM diagnostic reasoning.',
       implementation: 'Python backend, Cisco Packet Tracer environments, automation scripts.',
       status: 'Implemented',
-      repository: '#',
-      evidence: ['Python Backend Code', 'Cisco Topology Diagrams', 'Routing Tables']
+      repository: 'https://github.com/alena-tas12/NetAI-Sage',
+      evidence: ['Repository source tree', 'Backend API and diagnostic engines', 'Packet Tracer integration files']
     },
     {
       id: 'green-dashboard',
