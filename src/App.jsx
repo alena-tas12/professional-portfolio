@@ -154,7 +154,7 @@ function App() {
         <div id="record" style={{padding: '4rem 3rem', background: 'rgba(255,255,255,0.02)', borderRadius: '12px', border: '1px solid rgba(255,255,255,0.1)'}}>
           <h2 className="section-title" style={{marginBottom: '1rem'}}>Master Professional Record</h2>
           <p style={{textAlign: 'center', color: '#94a3b8', marginBottom: '3rem'}}>
-            <a href="#" style={{color: '#06b6d4', textDecoration: 'none', borderBottom: '1px dashed #06b6d4'}}>Download Formal PDF Resume</a>
+            <a href="https://github.com/alena-tas12" target="_blank" rel="noreferrer" style={{color: '#06b6d4', textDecoration: 'none', borderBottom: '1px dashed #06b6d4'}}>Browse Verified Project Repositories</a>
           </p>
           
           <div style={{ display: 'grid', gridTemplateColumns: '1fr', gap: '3rem', maxWidth: '800px', margin: '0 auto' }}>
